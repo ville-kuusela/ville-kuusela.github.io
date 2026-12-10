@@ -35,7 +35,7 @@ const ProjectsSection = () => {
       </div>
 
       <p className="text-sm text-off-black leading-relaxed mb-6">
-        Tässä on esimerkkejä vapaa-ajalla luomistani projekteista.
+        Tässä on esimerkkejä vapaa-ajalla huvikseni luomistani sovelluksista.
       </p>
 
       <div className="grid gap-4">

@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 
 const skills = [
-  "Vue", "Nuxt", "React", "Next.js", "React Native", "TypeScript", "CSS", "Tailwind CSS", "Storyblok CMS", "Shopware", "Laravel", "PHP"
+  "Nuxt", "Vue", "Next.js", "React", "React Native", "TypeScript", "Tailwind CSS", "Laravel", "PHP", "MySQL", "Storyblok", "Shopware", "Git", "GitHub", "Claude", "GitHub Copilot" 
 ];
 
 const SkillsSection = () => {

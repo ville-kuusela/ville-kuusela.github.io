@@ -12,7 +12,7 @@ const Index = () => {
       subtitle: "Meiko Oy",
       period: "2023 - 2026",
       description:
-        "Olin mukana monipuolisissa verkko- ja mobiilisovellusprojekteissa, käyttäen sekä frontend- että backend-teknologioita. Työskentelin sekä tiimien osana että myös itsenäisesti projektien teknisestä toteutuksesta vastaten.",
+        "Olin mukana monipuolisissa asiakasprojekteissa kehittämässä verkko- ja mobiilisovelluksia, verkkokauppoja ja yrityssivustoja. Teknologiat ja työtavat vaihtelivat projektista toiseen, ja tein töitä sekä osana tiimiä että myös itsenäisesti.",
     },
   ];
 
@@ -21,7 +21,7 @@ const Index = () => {
       title: 'Tietojenkäsittelyn tutkinto-ohjelma',
       subtitle: 'Jyväskylän ammattikorkeakoulu',
       period: '2020 - 2024',
-      description: 'Perehdyin opinnoissani monipuolisesti web-sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.'
+      description: 'Perehdyin opinnoissani monipuolisesti sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.'
     }
   ]
 

@@ -8,13 +8,16 @@ const AboutSection = () => {
       </div>
       <div className="space-y-4 text-sm text-off-black leading-relaxed">
         <p>
-          Hei! Olen JavaScript-kehittämiseen erikoistunut ohjelmistokehittäjä Jyväskylästä. Työkokemukseni ja opintojeni aikana olen kerryttänyt monipuolista osaamista nopeiden ja laadukkaiden verkko- ja mobiilisovellusten luomisesta. Hallitsen tekoälytyökalujen, kuten GitHub Copilotin ja Clauden, käytön työskentelyni tehostamisessa.
+          Hei! Olen full stack -kehittäjä Jyväskylästä. Minulla on noin kolmen vuoden työkokemus verkko- ja mobiilisovellusten kehittämisestä, sekä tietojenkäsittelyn AMK-tutkinto. Vahvimmillani olen Nuxtin, Next.js:n ja React Nativen parissa. Backendissä olen käyttänyt Laravelia, jolla olen rakentanut rajapintoja, tietokantoja ja autentikaatiota.
         </p>
         <p>
-          Minulla on kokemusta monista JavaScript-frameworkeista, etenkin Vue/Nuxt ja React/React Native/Next.js. Olen perehtynyt myös Laravel-ekosysteemiin, jonka kautta olen päässyt sukeltamaan myös backendin ja tietokantojen maailmaan.
+          Työurani laajimmassa projektissa vastasin yksin työyhteisöjen hyvinvointiin keskittyvän sovelluskokonaisuuden kehityksestä: verkkosovelluksesta (Vue), mobiilisovelluksesta (React Native), backendistä (Laravel) ja hallintapaneelista (Filament). Otin projektin hoitaakseni edellisen kehittäjän jäljiltä, rakensin mobiilisovelluksen alusta loppuun ja osallistuin myös asiakaspalavereihin ja suunnitteluun. Lisäksi olen toteuttanut yrityssivustoja Storyblok-sisällönhallintajärjestelmällä ja verkkokauppoja Shopware-järjestelmällä.
         </p>
         <p>
-          Ohjelmistokehittäjänä tärkeimmät arvoni ovat luotettavuus ja laadukkuus. Minulle on tärkeää että työni jälki on hyvää ja koodini on tasokasta. Työskentelen tehokkaasti sekä tiimien jäsenenä että myös itsenäisesti.
+          Työssäni olen oppinut viemään projekteja valmiiksi aikataulujen ja asiakkaiden tarpeiden mukaan. Pärjään hyvin itsenäisesti, mutta teen töitä mielelläni myös tiimissä. Olen käyttänyt tekoälytyökaluja, kuten GitHub Copilotia ja Claudea koodin luonnostelussa ja virheiden ratkomisessa, ja viime aikoina tutustunut myös agenttipohjaiseen kehitykseen Claude Coden avulla.
+        </p>
+        <p>
+          Etsin tällä hetkellä uutta työpaikkaa, joten minuun voi olla yhteydessä!
         </p>
       </div>
     </section>
