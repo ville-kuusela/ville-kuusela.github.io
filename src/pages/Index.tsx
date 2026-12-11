@@ -18,7 +18,7 @@ const Index = () => {
 
   const education: Highlight[] = [
     {
-      title: 'Tietojenkäsittelyn tutkinto-ohjelma',
+      title: 'Tradenomi (AMK), tietojenkäsittely',
       subtitle: 'Jyväskylän ammattikorkeakoulu',
       period: '2020 - 2024',
       description: 
