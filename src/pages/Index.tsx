@@ -10,9 +10,9 @@ const Index = () => {
     {
       title: "Ohjelmistokehittäjä",
       subtitle: "Meiko Oy",
-      period: "2023 - 2026",
+      period: "Elokuu 2023 - Joulukuu 2026",
       description:
-        "Olin mukana monipuolisissa asiakasprojekteissa kehittämässä verkko- ja mobiilisovelluksia, verkkokauppoja ja yrityssivustoja. Teknologiat ja työtavat vaihtelivat projektista toiseen, ja tein töitä sekä osana tiimiä että myös itsenäisesti.",
+        ["Olin mukana monipuolisissa asiakasprojekteissa kehittämässä verkko- ja mobiilisovelluksia, verkkokauppoja ja yrityssivustoja. Teknologiat ja työtavat vaihtelivat projektista toiseen, ja tein töitä sekä osana tiimiä että myös itsenäisesti.","Lomautettuna tammikuusta 2026 alkaen, irtisanottu tuotannollisista ja taloudellisista syistä joulukuussa 2026."],
     },
   ];
 
@@ -21,7 +21,8 @@ const Index = () => {
       title: 'Tietojenkäsittelyn tutkinto-ohjelma',
       subtitle: 'Jyväskylän ammattikorkeakoulu',
       period: '2020 - 2024',
-      description: 'Perehdyin opinnoissani monipuolisesti sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.'
+      description: 
+        ['Perehdyin opinnoissani monipuolisesti sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.']
     }
   ]
 

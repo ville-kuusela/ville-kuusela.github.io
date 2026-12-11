@@ -20,9 +20,13 @@ const ExperienceSection = ({ highlights, title }: { highlights: Highlight[], tit
             <p className="text-sm text-accent font-medium mt-1">
               {job.subtitle}
             </p>
-            <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
-              {job.description}
-            </p>
+            <div className="mt-2 space-y-2">
+              {job.description.map((paragraph, j) => (
+                <p key={j} className="text-sm text-muted-foreground leading-relaxed">
+                  {paragraph}
+                </p>
+              ))}
+            </div>          
           </div>
         ))}
       </div>
