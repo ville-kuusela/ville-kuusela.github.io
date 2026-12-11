@@ -20,9 +20,9 @@ const Index = () => {
     {
       title: 'Tradenomi (AMK), tietojenkäsittely',
       subtitle: 'Jyväskylän ammattikorkeakoulu',
-      period: '2020 - 2024',
+      period: 'Elokuu 2020 - Tammikuu 2024',
       description: 
-        ['Perehdyin opinnoissani monipuolisesti sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.']
+        ['Perehdyin opinnoissani monipuolisesti full stack -sovelluskehitykseen, mitä kautta sain vankan perustan uralleni. Minut palkittiin stipendillä nopeasta edistyksestäni ja erinomaisista arvosanoistani.']
     }
   ]
 
